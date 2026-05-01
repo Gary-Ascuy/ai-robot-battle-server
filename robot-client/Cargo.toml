@@ -1,0 +1,12 @@
+[package]
+name = "robot-client"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+serialport = "4.6"
+anyhow = "1.0"
+tracing = "0.1"
+tracing-subscriber = "0.3"
+ctrlc = "3.4"
+tokio = { version = "1.40", features = ["rt-multi-thread"] }
