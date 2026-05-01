@@ -1,0 +1,29 @@
+# Rust
+target/
+**/*.rs.bk
+Cargo.lock
+
+# macOS
+.DS_Store
+
+# Xcode
+ios-app/**/*.xcodeproj/xcuserdata/
+ios-app/**/*.xcodeproj/project.xcworkspace/xcuserdata/
+ios-app/**/*.moved-aside
+ios-app/**/*.pbxuser
+ios-app/**/*.mode1v3
+ios-app/**/*.mode2v3
+ios-app/DerivedData/
+*.ipa
+*.dSYM.zip
+*.dSYM
+
+# Swift Package Manager
+ios-app/.build/
+
+# CocoaPods
+ios-app/Pods/
+
+# Environment
+.env
+.env.local
